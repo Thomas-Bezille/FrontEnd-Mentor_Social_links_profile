@@ -1,0 +1,102 @@
+:root {
+  --main-color: hsl(75, 94%, 57%);
+  --light-grey: hsl(0, 0%, 20%);
+  --grey: hsl(0, 0%, 12%);
+  --dark-grey: hsl(0, 0%, 8%);
+  --font-size: 14px;
+}
+
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url(./assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--dark-grey);
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  color: #f1f1f1;
+  font-size: var(--font-size);
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background: var(--grey);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 2rem 1rem 2rem;
+  border-radius: 1rem;
+}
+
+img {
+  border-radius: 50%;
+  width: 8rem;
+}
+
+.username {
+  margin: 2rem 0 1rem 0;
+  font-weight: 700;
+}
+
+.city {
+  color: var(--main-color);
+  font-weight: 700;
+}
+
+.description {
+  margin: 2rem 0 1rem 0;
+}
+
+ul {
+  width: 100%;
+}
+
+ul li {
+  list-style: none;
+  text-align: center;
+}
+
+ul li a {
+  display: inline-block;
+  color: #f1f1f1;
+  font-weight: bold;
+  text-decoration: none;
+  background: var(--light-grey);
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 1rem 0;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease-in-out;
+}
+
+ul li a:hover {
+  background: var(--main-color);
+  color: var(--dark-grey);
+}
+
+.attribution {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 450px) {
+  .container {
+    width: 350px;
+  }
+}
